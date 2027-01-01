@@ -32,15 +32,36 @@ Simulates individual red, green and blue emitters arranged in a triangular patte
 
 ## Windows installation
 
-1. Install the mpv media player.
-2. Open `%APPDATA%\mpv`.
-3. Copy the `shaders` folder into that directory.
-4. Copy `config/input.conf` into `%APPDATA%\mpv\input.conf`.
-5. Restart mpv.
+### Requirements
 
-Open any video normally. The LED effects are optional and are activated only when pressing F5 or F6.
+- Windows.
+- mpv media player with GLSL shader support.
+- A compatible GPU rendering backend.
 
-F7 restores normal playback.
+### Installation
+
+1. Download and install [mpv](https://mpv.io/installation/).
+2. Download this repository using **Code → Download ZIP**.
+3. Extract the ZIP archive.
+4. Open the mpv configuration directory by entering `%APPDATA%\mpv` in Windows File Explorer.
+5. If the `mpv` folder does not exist, create it.
+6. Copy the `shaders` folder from this project into the mpv configuration directory.
+7. Open the `config/input.conf` file included in this project.
+8. Copy its three keyboard shortcut lines into your own `%APPDATA%\mpv\input.conf` file.
+
+**Important:** If `input.conf` already exists, append the three lines instead of replacing the existing file.
+
+### Keyboard controls
+
+| Key | Action |
+|---|---|
+| F5 | Activate RGB LED WALL |
+| F6 | Activate classic LED WALL |
+| F7 | Disable shaders and restore original video |
+
+Restart mpv after installation. Open any video normally and activate the LED effects whenever you want using the keyboard shortcuts.
+
+The shaders are optional and do not alter normal playback unless activated.
 
 ## Technical details
 
