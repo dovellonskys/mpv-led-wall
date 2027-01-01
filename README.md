@@ -10,7 +10,7 @@ An experimental project that transforms ordinary video playback into a simulated
 
 - Circular LED emitters.
 - RGB subpixel simulation.
-- Adjustable pixel pitch through shader parameters.
+- Customizable pixel pitch by editing shader constants.
 - Real-time GPU processing.
 - Optional activation through keyboard shortcuts.
 
